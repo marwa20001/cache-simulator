@@ -1,0 +1,73 @@
+{
+  "matrix_n": 48,
+  "accesses_per_matmul": 442368,
+  "size_vs_associativity_ijk": {
+    "1KB_1way": 0.3811,
+    "1KB_2way": 0.2873,
+    "1KB_4way": 0.2678,
+    "1KB_8way": 0.2678,
+    "2KB_1way": 0.3633,
+    "2KB_2way": 0.2772,
+    "2KB_4way": 0.2672,
+    "2KB_8way": 0.2671,
+    "4KB_1way": 0.2877,
+    "4KB_2way": 0.2717,
+    "4KB_4way": 0.2663,
+    "4KB_8way": 0.2661,
+    "8KB_1way": 0.1381,
+    "8KB_2way": 0.0591,
+    "8KB_4way": 0.0489,
+    "8KB_8way": 0.0326,
+    "16KB_1way": 0.1046,
+    "16KB_2way": 0.0244,
+    "16KB_4way": 0.0211,
+    "16KB_8way": 0.0326,
+    "32KB_1way": 0.0959,
+    "32KB_2way": 0.0141,
+    "32KB_4way": 0.0028,
+    "32KB_8way": 0.002,
+    "64KB_1way": 0.0959,
+    "64KB_2way": 0.0139,
+    "64KB_4way": 0.002,
+    "64KB_8way": 0.002
+  },
+  "loop_order_8KB_2way": {
+    "ijk": 0.0591,
+    "ikj": 0.037,
+    "jik": 0.0662,
+    "jki": 0.2376,
+    "kij": 0.0419,
+    "kji": 0.2324
+  },
+  "blocking_8KB_2way": {
+    "naive_ijk": 0.0591,
+    "tile_8": 0.0112,
+    "tile_16": 0.0101,
+    "tile_24": 0.0108
+  },
+  "replacement_random_trace_32KB_4way": {
+    "lru": 0.5008,
+    "fifo": 0.5017,
+    "random": 0.4999
+  },
+  "replacement_matmul_4KB_4way": {
+    "lru": 0.2663,
+    "fifo": 0.2758,
+    "random": 0.2102
+  },
+  "write_policy_8KB_2way": {
+    "write_back_lines_written": 924,
+    "write_through_stores_to_memory": 110592
+  },
+  "two_level": {
+    "l1_miss_rate": 0.0591,
+    "l2_local_miss_rate": 0.0319,
+    "amat_cycles": 1.78,
+    "latencies": {
+      "l1": 1,
+      "l2": 10,
+      "memory": 100
+    }
+  },
+  "seconds": 10.3
+}
